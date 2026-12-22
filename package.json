@@ -1,0 +1,11 @@
+{
+  "name": "agent-loop-trial",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:slow": "node --test \"test-slow/**/*.test.js\""
+  }
+}
